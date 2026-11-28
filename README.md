@@ -2,6 +2,8 @@
 
 Ferramenta web para preparar documentos de ocorrência de ponto e organizar PDFs de departamento pessoal.
 
+**[Abrir o site](https://asapx380.github.io/rotina-rh/)** · [Código no GitHub](https://github.com/Asapx380/rotina-rh)
+
 O projeto surgiu de uma necessidade da rotina da minha noiva: reunir relatos e evidências, seguir os modelos da empresa e separar documentos que chegam no mesmo arquivo. A ideia é facilitar esse trabalho sem tirar da profissional de RH a revisão dos fatos e dos documentos.
 
 A versão atual funciona no navegador, com armazenamento local. A integração com ChatGPT está planejada e ainda não faz parte das funcionalidades disponíveis.
@@ -85,6 +87,8 @@ node scripts/build.mjs
 ```
 
 O GitHub Actions executa essas verificações em pushes para `main` e em pull requests.
+
+O workflow **Publicar site** valida o projeto e publica somente o conteúdo de `dist/` no GitHub Pages a cada push na `main`. Configurações locais, testes e documentos de trabalho não são incluídos na hospedagem.
 
 Os testes cobrem seleção e edição de páginas, geração de Word, preenchimento de modelos, anexos, backup, autosave, regras de revisão, escape do conteúdo da prévia e contraste das cores dos temas. A conferência visual no Microsoft Word continua necessária.
 

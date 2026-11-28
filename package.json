@@ -5,6 +5,7 @@
   "type": "module",
   "description": "Documentos de ponto e organização de PDFs com processamento local",
   "license": "MIT",
+  "homepage": "https://asapx380.github.io/rotina-rh/",
   "engines": {
     "node": ">=24"
   },
