@@ -1,0 +1,5 @@
+{
+  "liveServer.settings.root": "/",
+  "files.exclude": { "**/tmp": true, "rotina-rh": true, "stlye.css": true },
+  "search.exclude": { "vendor/**": true, "tmp/**": true, "dist/**": true, "rotina-rh/**": true }
+}

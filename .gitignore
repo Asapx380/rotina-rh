@@ -1,0 +1,35 @@
+node_modules/
+tmp/
+dist/
+output/
+*.log
+.env
+.env.*
+!.env.example
+rotina-rh/
+.openai/
+stlye.css
+
+# Configuração local das ferramentas
+.codex/
+.agents/
+.aws/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+
+# Documentos de trabalho e backups nunca pertencem ao repositório
+backups/
+uploads/
+dados/
+anexos/
+*.docx
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.pem
+*.key
+*.p12
+*.pfx
